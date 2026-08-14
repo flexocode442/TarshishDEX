@@ -39,6 +39,8 @@ def main() -> None:
     os.makedirs(AUDIO_DIR, exist_ok=True)
     from mutagen.mp3 import MP3
 
+import utils.transport
+import utils.session
     manifest = {}
     total = 0.0
     for n, text in SCENES.items():
